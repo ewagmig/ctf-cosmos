@@ -1,0 +1,29 @@
+{
+  "type": "cosmos-sdk/StdTx",
+  "value": {
+    "msg": [
+      {
+        "type": "adv/deposit",
+        "value": {
+          "id": "95cff2fc13d9d2b8a086c3f19c5c8766098b9d0c2356d0631bd41e7e53958224",
+          "amount": {
+            "denom": "ctc",
+            "amount": "100"
+          },
+          "depositor": "cosmos17m4n0fkgwvjw4uykuvj7wgxx6085entv237ulh"
+        }
+      }
+    ],
+    "fee": {
+      "amount": [
+        {
+          "denom": "ctc",
+          "amount": "10"
+        }
+      ],
+      "gas": "200000"
+    },
+    "signatures": null,
+    "memo": ""
+  }
+}

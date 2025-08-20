@@ -1,0 +1,25 @@
+{
+  "type": "cosmos-sdk/StdTx",
+  "value": {
+    "msg": [
+      {
+        "type": "adv/DeleteAdvertisement",
+        "value": {
+          "id": "invalid_id",
+          "creator": "cosmos17m4n0fkgwvjw4uykuvj7wgxx6085entv237ulh"
+        }
+      }
+    ],
+    "fee": {
+      "amount": [
+        {
+          "denom": "ctc",
+          "amount": "10"
+        }
+      ],
+      "gas": "200000"
+    },
+    "signatures": null,
+    "memo": ""
+  }
+}
